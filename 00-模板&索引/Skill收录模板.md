@@ -1,0 +1,25 @@
+---
+使用场景: 内容创作
+一句话作用: 消除 AI 腔，让生成的中文和改稿读起来像真人在说话
+仓库地址: https://github.com/KKKKhazix/human-writing
+适用工具: Claude Code / Codex / 聊天窗口(蒸馏版)
+触发指令: 用活人感写作
+状态: 待安装
+---
+
+## 安装指令
+
+**方式一：直接让 Agent 安装（最省事）**
+```text
+帮我安装这个 skill：https://github.com/KKKKhazix/human-writing
+```
+
+## 日常调用
+
+```text
+用活人感写作，把下面这些材料写成一篇知乎回答。
+```
+
+## 适用边界与避坑
+- **不适用场景**：公文、合同、技术文档、代码和翻译不要使用它。
+- **安装注意**：手动安装时必须把整个文件夹（含 `references/` 和 `scripts/`）一起放进去，不能只复制单个 `SKILL.md`。
