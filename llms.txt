@@ -59,12 +59,12 @@
 
 ## 02-SKILL（AI Skill 技能收录）
 
-- [anatomy](./02-SKILL/anatomy.md): anatomy Skill 收录文档
-- [andrej-karpathy-skills](./02-SKILL/andrej-karpathy-skills.md): andrej-karpathy-skills 收录文档
-- [awesome-copilot](./02-SKILL/awesome-copilot.md): awesome-copilot 收录文档
-- [human-writing](./02-SKILL/human-writing.md): human-writing 写作风格优化 Skill 收录文档
-- [khazix-skills](./02-SKILL/khazix-skills.md): khazix-skills 收录文档
-- [ppt-master](./02-SKILL/ppt-master.md): ppt-master 演示文稿生成 Skill 收录文档
-- [prompt-enhancer](./02-SKILL/prompt-enhancer.md): prompt-enhancer 提示词增强 Skill 收录文档
-- [prompt-optimizer-skill](./02-SKILL/prompt-optimizer-skill.md): prompt-optimizer-skill 提示词优化 Skill 收录文档
-- [rea](./02-SKILL/rea.md): rea Skill 收录文档
+- [anatomy](./02-SKILL/anatomy.md): [技术可视化] 通过真实机械/物理隐喻生成精细、可交互的等轴测技术原理图（支持 SVG、WebGL 与 3D）
+- [andrej-karpathy-skills](./02-SKILL/andrej-karpathy-skills.md): [工程规范] 基于 Andrej Karpathy 总结的 LLM 编码常见陷阱，用四项原则约束编程助手行为
+- [awesome-copilot](./02-SKILL/awesome-copilot.md): [社区生态索引] GitHub Copilot 官方社区定制合集，收录各类指令、Agent、Skill、Hook、工作流与插件
+- [human-writing](./02-SKILL/human-writing.md): [内容创作] 消除 AI 腔、报告腔和翻案腔，让生成的中文和改稿读起来像一个具体的人在说话
+- [khazix-skills](./02-SKILL/khazix-skills.md): [效率与研发合集] 数字生命卡兹克开源的 7 合 1 AI Skills 合集（含多模型协作、洁癖整理、横纵分析等）
+- [ppt-master](./02-SKILL/ppt-master.md): [办公演示] 将文档或主题本地生成原生可编辑的 .pptx 演示文稿，支持图表、动画、演讲稿配音与自定义母版
+- [prompt-enhancer](./02-SKILL/prompt-enhancer.md): [提示词构建] 将零散想法、口语草稿或待改进提示词转化为结构化的复制即用提示词
+- [prompt-optimizer-skill](./02-SKILL/prompt-optimizer-skill.md): [提示词构建] 中英双语提示词优化器，严格保留用户原话不编造细节，仅输出可复制提示词而不代为执行
+- [rea](./02-SKILL/rea.md): [逆向工程] 将 AI 编程助手连接至 Ghidra、IDA、Hopper 等逆向工具，从应用行为到原生二进制进行逆向与重构
