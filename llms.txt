@@ -1,6 +1,6 @@
 # AI-Agent
 
-> 个人 AI 提示词与 Agent Skill 知识库（基于 Obsidian 与 GitHub 同步维护），按工作流阶段组织结构化 Prompt 与可复用 Skill。所有条目使用相对路径指向仓库内的原始 Markdown 文件，便于 LLM、AI Agent 与本地工具直接检索和读取。
+> 个人 AI 提示词与 Agent Skill 知识库（基于 Obsidian 与 GitHub 同步维护），按工作流阶段组织结构化 Prompt、可复用 Skill 与工具资源。所有条目使用相对路径指向仓库内的原始 Markdown 文件，便于 LLM、AI Agent 与本地工具直接检索和读取。
 
 ## 仓库导航与模板
 
@@ -77,3 +77,40 @@
 - [prompt-enhancer](./02-SKILL/prompt-enhancer.md): [提示词构建] 将零散想法、口语草稿或待改进提示词转化为结构化的复制即用提示词
 - [prompt-optimizer-skill](./02-SKILL/prompt-optimizer-skill.md): [提示词构建] 中英双语提示词优化器，严格保留用户原话不编造细节，仅输出可复制提示词而不代为执行
 - [rea](./02-SKILL/rea.md): [逆向工程] 将 AI 编程助手连接至 Ghidra、IDA、Hopper 等逆向工具，从应用行为到原生二进制进行逆向与重构
+- [blender-skills](./02-SKILL/blender-skills.md): [3D 创作] 为建模、材质和渲染选择 Blender 专项技能
+- [Amazon-Skills-Liang](./02-SKILL/Amazon-Skills-Liang.md): [电商运营] 用中文工作流分析亚马逊关键词、Listing 和费用
+- [Amazon-Skills](./02-SKILL/Amazon-Skills.md): [电商运营] 研究亚马逊搜索词、竞品与商品页
+- [eCommerce-Skills](./02-SKILL/eCommerce-Skills.md): [电商运营] 跨平台对比竞品、营销与供应链信息
+- [nexscope-ecommerce-skills](./02-SKILL/nexscope-ecommerce-skills.md): [电商运营] 按站点和数据接口选择选品、趋势与关键词技能
+- [Skill-Routing-Kit](./02-SKILL/Skill-Routing-Kit.md): [技能管理] 帮助 Codex 在多个技能和插件中选择合适入口
+- [anthropics-skills](./02-SKILL/anthropics-skills.md): [技能合集] 参考 Anthropic 示例编写技能并处理常见文档
+- [agentic-awesome-skills](./02-SKILL/agentic-awesome-skills.md): [技能合集] 按任务挑选可复用技能并组合工作流
+- [impeccable](./02-SKILL/impeccable.md): [界面设计] 审查界面层级与交互并指导前端精修
+- [ui-ux-pro-max-skill](./02-SKILL/ui-ux-pro-max-skill.md): [界面设计] 按产品场景选择配色、字体与组件方案
+- [taste-skill](./02-SKILL/taste-skill.md): [界面设计] 根据视觉参考控制页面构图、字体与细节
+- [superpowers](./02-SKILL/superpowers.md): [软件工程] 把需求讨论、实施计划、测试与审查串成开发流程
+- [mattpocock-skills](./02-SKILL/mattpocock-skills.md): [软件工程] 通过需求追问、原型与测试明确工程任务
+- [openmotion](./02-SKILL/openmotion.md): [视频制作] 把参考视频的节奏和布局转为可编辑动效
+- [skill-prompt-generator](./02-SKILL/skill-prompt-generator.md): [图像创作] 组合人物、服装和光线特征生成摄影提示词
+- [mono-color-skill](./02-SKILL/mono-color-skill.md): [图像创作] 用单色油墨、网点和留白设计印刷风格海报
+- [photo-abstract-editorial](./02-SKILL/photo-abstract-editorial.md): [图像创作] 保留原照片主体并加入抽象图形与编辑式排版
+
+## 03-工具与资源（应用、开发工具与资料目录）
+
+- [open-kimi-ppt-skill](./03-工具与资源/open-kimi-ppt-skill.md): [办公演示] 原为可编辑演示文稿生成工具，作者已因版权原因清空内容
+- [awesome-openclaw-skills](./03-工具与资源/awesome-openclaw-skills.md): [技能目录] 从按主题筛选的 ClawHub 目录查找技能
+- [anbeime-skill](./03-工具与资源/anbeime-skill.md): [技能目录] 检索按领域收录的技能包与上游来源
+- [claude-code-skills](./03-工具与资源/claude-code-skills.md): [技能目录] 按开发团队和用途查找 Claude Code 技能
+- [everything](./03-工具与资源/everything.md): [开发参考] 按应用查找开源软件实现与源码
+- [craft-anything](./03-工具与资源/craft-anything.md): [开发工具] 从授权软件的交互行为提炼需求并验证新实现
+- [claude-code](./03-工具与资源/claude-code.md): [开发工具] 在命令行中阅读项目、修改代码并运行测试
+- [Cloud189Checkin](./03-工具与资源/Cloud189Checkin.md): [日常自动化] 为天翼网盘配置定时签到
+- [awesome-design-md](./03-工具与资源/awesome-design-md.md): [设计参考] 按品牌查阅配色、字体、留白与组件规范分析
+- [tavily-python](./03-工具与资源/tavily-python.md): [搜索与数据] 通过 Tavily SDK 在脚本中接入网络检索
+- [Agent-Reach](./03-工具与资源/Agent-Reach.md): [搜索与数据] 让 Agent 读取和检索多个内容平台的公开资料
+- [neo-assetmaker](./03-工具与资源/neo-assetmaker.md): [素材制作] 制作明日方舟电子通行证 2.1 所需的图形素材
+- [FlClash](./03-工具与资源/FlClash.md): [网络工具] 用图形界面管理跨平台代理配置
+- [qiguangji](./03-工具与资源/qiguangji.md): [网站开发] 搭建带管理后台的个人博客
+- [pixez-flutter](./03-工具与资源/pixez-flutter.md): [阅读与影音] 在第三方客户端浏览 Pixiv 插画和动图
+- [hongguo-player](./03-工具与资源/hongguo-player.md): [阅读与影音] 在桌面端浏览与播放红果短剧
+- [JHenTai](./03-工具与资源/JHenTai.md): [阅读与影音] 在多平台漫画阅读器中管理浏览与阅读进度
