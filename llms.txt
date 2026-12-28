@@ -72,6 +72,7 @@
 - [awesome-copilot](./02-SKILL/awesome-copilot.md): [社区生态索引] GitHub Copilot 官方社区定制合集，收录各类指令、Agent、Skill、Hook、工作流与插件
 - [human-writing](./02-SKILL/human-writing.md): [内容创作] 消除 AI 腔、报告腔和翻案腔，让生成的中文和改稿读起来像一个具体的人在说话
 - [khazix-skills](./02-SKILL/khazix-skills.md): [效率与研发合集] 数字生命卡兹克开源的 7 合 1 AI Skills 合集（含多模型协作、洁癖整理、横纵分析等）
+- [ppt-editorial-design](./02-SKILL/ppt-editorial-design.md): [办公演示] 用编辑式排版生成或重排 PPT，通过留白、基线对齐和字号对比突出每页重点，避免重复卡片与无意义装饰（[技能正文](./02-SKILL/ppt-editorial-design/SKILL.md)）
 - [ppt-master](./02-SKILL/ppt-master.md): [办公演示] 将文档或主题本地生成原生可编辑的 .pptx 演示文稿，支持图表、动画、演讲稿配音与自定义母版
 - [prompt-enhancer](./02-SKILL/prompt-enhancer.md): [提示词构建] 将零散想法、口语草稿或待改进提示词转化为结构化的复制即用提示词
 - [prompt-optimizer-skill](./02-SKILL/prompt-optimizer-skill.md): [提示词构建] 中英双语提示词优化器，严格保留用户原话不编造细节，仅输出可复制提示词而不代为执行
