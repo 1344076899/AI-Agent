@@ -1,0 +1,13 @@
+interface:
+  display_name: 精简指令与减少返工
+  short_description: 把口语需求改成可执行指令，保留业务规则，减少重复生成和无关输出
+  default_prompt: 用 $trim-task 把下面的需求改成一句能直接发出的指令，先不执行。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

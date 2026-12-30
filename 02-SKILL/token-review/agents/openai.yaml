@@ -1,0 +1,13 @@
+interface:
+  display_name: Token 用量复盘
+  short_description: 审计近三十天的会话与日志，定位重复读取、冗余输出并提炼指令缩写
+  default_prompt: 用 $token-review 审计近30天可访问的本地 AI 会话和项目日志，精简列出重复上下文、冗余输出、工具调用浪费和前5个高频指令的缩写建议。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

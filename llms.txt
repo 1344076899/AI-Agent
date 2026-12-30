@@ -76,6 +76,8 @@
 - [ppt-master](./02-SKILL/ppt-master.md): [办公演示] 将文档或主题本地生成原生可编辑的 .pptx 演示文稿，支持图表、动画、演讲稿配音与自定义母版
 - [prompt-enhancer](./02-SKILL/prompt-enhancer.md): [提示词构建] 将零散想法、口语草稿或待改进提示词转化为结构化的复制即用提示词
 - [prompt-optimizer-skill](./02-SKILL/prompt-optimizer-skill.md): [提示词构建] 中英双语提示词优化器，严格保留用户原话不编造细节，仅输出可复制提示词而不代为执行
+- [token-review](./02-SKILL/token-review.md): [提示词构建] Token 用量复盘，从会话和项目日志中找出重复读取、冗余输出及高频指令
+- [trim-task](./02-SKILL/trim-task.md): [提示词构建] 精简指令与减少返工，保留业务口径、验收条件和发布权限
 - [rea](./02-SKILL/rea.md): [逆向工程] 将 AI 编程助手连接至 Ghidra、IDA、Hopper 等逆向工具，从应用行为到原生二进制进行逆向与重构
 - [blender-skills](./02-SKILL/blender-skills.md): [3D 创作] 为建模、材质和渲染选择 Blender 专项技能
 - [Amazon-Skills-Liang](./02-SKILL/Amazon-Skills-Liang.md): [电商运营] 用中文工作流分析亚马逊关键词、Listing 和费用
